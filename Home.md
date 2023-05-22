@@ -12,13 +12,13 @@
 - ### [프로젝트 참여자](https://github.com/greenyeast/23-OSS-airline-ticket/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 ## 3. 디자인
-- ### [로고](https://github.com/greenyeast/23-OSS-airline-ticket/wiki/UX)
+- [로고](https://github.com/greenyeast/23-OSS-airline-ticket/wiki/UX)
 
 ## 4. 회고
-- ### [회고](https://github.com/greenyeast/23-OSS-airline-ticket/wiki/%ED%9A%8C%EA%B3%A0)
+- [회고](https://github.com/greenyeast/23-OSS-airline-ticket/wiki/%ED%9A%8C%EA%B3%A0)
 
 
 ## made by
 ----
- - ### 김가영 [greenyeast GITHUB LINK](https://github.com/greenyeast)
- - ### 박상헌 [oldprize47 GITHUB LINK](https://github.com/oldprize47)
+ - 김가영 [greenyeast GITHUB LINK](https://github.com/greenyeast)
+ - 박상헌 [oldprize47 GITHUB LINK](https://github.com/oldprize47)
